@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scale Faster | Business Growth Coaching</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #fff;
+            color: #667eea;
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Social Proof */
+        .social-proof {
+            background: #f8f9fa;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .social-proof p {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .logos {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            opacity: 0.6;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #333;
+        }
+
+        /* Problem Section */
+        .problem {
+            padding: 100px 0;
+        }
+
+        .problem h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .problem-card {
+            padding: 30px;
+            border-left: 4px solid #667eea;
+            background: #f8f9fa;
+        }
+
+        .problem-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        /* Solution Section */
+        .solution {
+            background: #1a1a2e;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .solution h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .solution-card {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .solution-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .solution-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .solution-card p {
+            opacity: 0.9;
+        }
+
+        /* Results Section */
+        .results {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .results h2 {
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+        }
+
+        .result-item {
+            padding: 30px;
+        }
+
+        .result-number {
+            font-size: 4rem;
+            font-weight: 800;
+            color: #667eea;
+            line-height: 1;
+        }
+
+        .result-label {
+            font-size: 1.1rem;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        /* Testimonial */
+        .testimonial {
+            background: #f8f9fa;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .testimonial blockquote {
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            line-height: 1.8;
+        }
+
+        .testimonial cite {
+            font-style: normal;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a2e;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .logos {
+                gap: 30px;
+            }
+
+            .problem h2,
+            .solution h2,
+            .results h2,
+            .cta h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Scale Your Business to 7 Figures Without Burning Out</h1>
+            <p>Proven systems and strategies that helped 200+ entrepreneurs 10x their revenue in 12 months or less.</p>
+            <a href="#cta" class="cta-button">Book Your Free Strategy Call →</a>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <p>Trusted by founders from</p>
+            <div class="logos">
+                <span class="logo">Forbes</span>
+                <span class="logo">Inc.</span>
+                <span class="logo">Entrepreneur</span>
+                <span class="logo">Fast Company</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <h2>Sound Familiar?</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <h3>📉 Revenue Plateau</h3>
+                    <p>You hit 6 figures but can't seem to break through to the next level. Every strategy you try falls flat.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>⏰ Working 24/7</h3>
+                    <p>You're doing everything yourself. More clients = more work. There's no leverage, no systems.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>🎯 Shiny Object Syndrome</h3>
+                    <p>You jump from tactic to tactic. Podcast one week, ads the next. Nothing gets traction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution">
+        <div class="container">
+            <h2>Here's How We Fix It</h2>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">🎯</div>
+                    <h3>Clarity & Positioning</h3>
+                    <p>Define your ideal customer, craft your message, and position yourself as the obvious choice.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">⚙️</div>
+                    <h3>Systems & Processes</h3>
+                    <p>Build repeatable systems for sales, delivery, and operations. Work less, achieve more.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">📈</div>
+                    <h3>Scalable Growth</h3>
+                    <p>Implement proven marketing channels that bring consistent, predictable revenue.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results">
+        <div class="container">
+            <h2>Real Results from Real Clients</h2>
+            <div class="results-grid">
+                <div class="result-item">
+                    <div class="result-number">200+</div>
+                    <div class="result-label">Clients Coached</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-number">$50M+</div>
+                    <div class="result-label">Revenue Generated</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-number">12</div>
+                    <div class="result-label">Month Average ROI</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-number">94%</div>
+                    <div class="result-label">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+        <div class="container">
+            <blockquote>"I went from $40k months to consistent $200k+ months in 8 months. The systems we built together completely transformed how I operate. I work less and make more."</blockquote>
+            <cite>— Sarah Chen, E-commerce Founder (sold for $12M)</cite>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <h2>Ready to Scale?</h2>
+            <p>Book a free 30-minute strategy call. No pitch, just actionable insights you can use immediately.</p>
+            <a href="#" class="cta-button">Claim Your Free Call →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Scale Faster Coaching. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHL Betting Analysis — March 1, 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #fff;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin: 30px 0 15px;
+            color: #667eea;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .highlight {
+            background: #fff3cd !important;
+            font-weight: 600;
+        }
+
+        .recommendation {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .recommendation strong {
+            color: #28a745;
+        }
+
+        .avoid {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .avoid strong {
+            color: #dc3545;
+        }
+
+        .stat-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .stat-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-item .label {
+            font-size: 0.85rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .stat-item .value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-top: 5px;
+        }
+
+        .emoji {
+            font-size: 1.3rem;
+            margin-right: 5px;
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #ddd;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media print {
+            body {
+                padding: 20px;
+            }
+
+            h2 {
+                page-break-before: auto;
+            }
+
+            .recommendation, .avoid {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>🏒 NHL Betting Analysis</h1>
+    <p class="subtitle">March 1, 2026 — Deep Dive Statistical Breakdown</p>
+
+    <h2>Today's Slate (6 Games)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Matchup</th>
+                <th>Time</th>
+                <th>Moneyline</th>
+                <th>O/U</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Vegas @ Pittsburgh</td>
+                <td>1:00 PM</td>
+                <td>VGK -148</td>
+                <td>6.5</td>
+            </tr>
+            <tr>
+                <td>Chicago @ Utah</td>
+                <td>4:00 PM</td>
+                <td>UTAH -310</td>
+                <td>6.5</td>
+            </tr>
+            <tr>
+                <td>Winnipeg @ San Jose</td>
+                <td>4:00 PM</td>
+                <td>WPG -120</td>
+                <td>6.5</td>
+            </tr>
+            <tr class="highlight">
+                <td>St. Louis @ Minnesota</td>
+                <td>5:00 PM</td>
+                <td>MIN -245</td>
+                <td>5.5</td>
+            </tr>
+            <tr class="highlight">
+                <td>Florida @ NY Islanders</td>
+                <td>6:30 PM</td>
+                <td>FLA -142</td>
+                <td>5.5</td>
+            </tr>
+            <tr>
+                <td>Calgary @ Anaheim</td>
+                <td>8:00 PM</td>
+                <td>ANA -180</td>
+                <td>6.5</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>🎯 TOP PICK: Florida Panthers @ NY Islanders</h2>
+    <p><strong>Line:</strong> FLA -142 &nbsp;|&nbsp; <strong>O/U:</strong> 5.5</p>
+
+    <div class="stat-box">
+        <div class="stat-item">
+            <div class="label">Florida Record</div>
+            <div class="value">30-26-3</div>
+        </div>
+        <div class="stat-item">
+            <div class="label">Islanders Record</div>
+            <div class="value">34-21-5</div>
+        </div>
+        <div class="stat-item">
+            <div class="label">Florida L10</div>
+            <div class="value">4-6-0 ❌</div>
+        </div>
+        <div class="stat-item">
+            <div class="label">Islanders L10</div>
+            <div class="value">7-3-0 ✅</div>
+        </div>
+    </div>
+
+    <h3>The Data</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Stat</th>
+                <th>Florida</th>
+                <th>NY Islanders</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Record</td>
+                <td>30-26-3 (63 pts)</td>
+                <td>34-21-5 (73 pts)</td>
+            </tr>
+            <tr>
+                <td>Last 10</td>
+                <td>4-6-0</td>
+                <td>7-3-0 🔥</td>
+            </tr>
+            <tr>
+                <td>Streak</td>
+                <td>L1</td>
+                <td>W4</td>
+            </tr>
+            <tr>
+                <td>Goal Diff</td>
+                <td>-14</td>
+                <td>+9</td>
+            </tr>
+            <tr>
+                <td>Home/Away</td>
+                <td>16-14-3 (Away)</td>
+                <td>16-10-2 (Home)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>My Read</h3>
+    <ul style="margin: 15px 0 15px 25px;">
+        <li>Islanders are <strong>HOT</strong> (7-3-0 L10, 4-game win streak)</li>
+        <li>Florida is <strong>COLD</strong> (4-6-0 L10, coming off loss)</li>
+        <li>Islanders have +9 goal diff vs Florida's -14</li>
+        <li>Home ice advantage (Islanders 16-10-2 at home)</li>
+        <li><strong>Line is wrong:</strong> Islanders should NOT be underdogs at home vs a cold team</li>
+    </ul>
+
+    <div class="recommendation">
+        <strong>🎲 Recommendation:</strong><br>
+        • NY Islanders ML (+122) — Value bet<br>
+        • Islanders Puck Line +1.5 (-165) — Safer play<br>
+        <strong>Confidence: 7/10</strong>
+    </div>
+
+    <h2>🎯 PLAY: Winnipeg @ San Jose</h2>
+    <p><strong>Line:</strong> WPG -120 &nbsp;|&nbsp; <strong>O/U:</strong> 6.5</p>
+
+    <h3>The Data</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Stat</th>
+                <th>Winnipeg</th>
+                <th>San Jose</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Record</td>
+                <td>23-26-9 (55 pts)</td>
+                <td>28-25-4 (60 pts)</td>
+            </tr>
+            <tr>
+                <td>Last 10</td>
+                <td>4-5-1</td>
+                <td>4-5-1</td>
+            </tr>
+            <tr>
+                <td>Goal Diff</td>
+                <td>-15</td>
+                <td>-24</td>
+            </tr>
+            <tr>
+                <td>Home/Away</td>
+                <td>12-11-5 (Away)</td>
+                <td>15-10-3 (Home)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>My Read</h3>
+    <ul style="margin: 15px 0 15px 25px;">
+        <li>San Jose has better record BUT Winnipeg is favored??</li>
+        <li>Both teams mediocre (similar L10)</li>
+        <li>San Jose at home should be favored or pick'em</li>
+        <li><strong>Line is backwards</strong> — this is a trap</li>
+    </ul>
+
+    <div class="recommendation">
+        <strong>🎲 Recommendation:</strong><br>
+        • San Jose ML (+100) — If available, this is value<br>
+        • UNDER 6.5 — Both teams bottom-feeders, low-scoring affair<br>
+        <strong>Confidence: 6/10</strong>
+    </div>
+
+    <h2>🎯 LEAN: St. Louis @ Minnesota</h2>
+    <p><strong>Line:</strong> MIN -245 &nbsp;|&nbsp; <strong>O/U:</strong> 5.5</p>
+
+    <h3>The Data</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Stat</th>
+                <th>St. Louis</th>
+                <th>Minnesota</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Record</td>
+                <td>21-29-9 (51 pts)</td>
+                <td>35-15-10 (80 pts)</td>
+            </tr>
+            <tr>
+                <td>Last 10</td>
+                <td>2-7-1 ❌</td>
+                <td>7-2-1 ✅</td>
+            </tr>
+            <tr>
+                <td>Goal Diff</td>
+                <td>-54</td>
+                <td>+27</td>
+            </tr>
+            <tr>
+                <td>Home/Away</td>
+                <td>14-12-6 (Away)</td>
+                <td>17-6-7 (Home) 🔥</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>My Read</h3>
+    <ul style="margin: 15px 0 15px 25px;">
+        <li>Minnesota is <strong>legit</strong> (3rd in West, 80 pts)</li>
+        <li>St. Louis is <strong>terrible</strong> (2-7-1 L10)</li>
+        <li>Minnesota at home is 17-6-7 (dominant)</li>
+        <li>Goal differential tells the story: +27 vs -54</li>
+        <li><strong>BUT:</strong> -245 is a TAX — need to win 71% to break even</li>
+    </ul>
+
+    <div class="recommendation">
+        <strong>🎲 Recommendation:</strong><br>
+        • Minnesota -1.5 (+105) — Better value than ML<br>
+        • UNDER 5.5 — Minnesota plays tight D at home<br>
+        <strong>Confidence: 8/10</strong>
+    </div>
+
+    <h2>⚠️ Games to Avoid</h2>
+
+    <h3>Vegas @ Pittsburgh</h3>
+    <div class="avoid">
+        <strong>❌ PASS</strong><br>
+        Vegas is good (Pacific leaders), but -148 on the road vs Pittsburgh is no value. Pittsburgh at home can compete with anyone. This is a "square" line — nothing to exploit.
+    </div>
+
+    <h3>Chicago @ Utah</h3>
+    <div class="avoid">
+        <strong>❌ PASS</strong><br>
+        Utah -310 means you risk $310 to win $100. That's 75% win rate needed to break even. Chicago is bad but not THAT bad. This is a trap line — too much juice.
+    </div>
+
+    <h3>Calgary @ Anaheim</h3>
+    <div class="avoid">
+        <strong>❌ PASS</strong><br>
+        Both teams are mediocre. Anaheim at home slight edge, but -180 is too rich for what this is. No clear statistical edge.
+    </div>
+
+    <h2>📊 Top 3 Bets Summary</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Play</th>
+                <th>Confidence</th>
+                <th>Reasoning</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="highlight">
+                <td>1</td>
+                <td>NY Islanders ML (+122)</td>
+                <td>7/10</td>
+                <td>Hot team at home vs cold team, line is wrong</td>
+            </tr>
+            <tr class="highlight">
+                <td>2</td>
+                <td>Minnesota -1.5 (+105)</td>
+                <td>8/10</td>
+                <td>Best team vs worst form, but ML has no value</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>San Jose ML (+100)</td>
+                <td>6/10</td>
+                <td>Line is backwards, home dog has value</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer">
+        <p><strong>⚠️ Disclaimer:</strong> This analysis is for entertainment purposes only. Sports betting involves risk. 
+        Always check starting lineups and injuries before placing bets. Bet responsibly and never wager more than you can afford to lose.</p>
+        <p style="margin-top: 15px;">Generated by Rook Analytics | March 1, 2026</p>
+    </div>
+</body>
+</html>
